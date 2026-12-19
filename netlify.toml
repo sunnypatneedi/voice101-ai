@@ -13,6 +13,12 @@
 [[plugins]]
   package = "@netlify/plugin-lighthouse"
 
+# Missing hashed assets should 404 (not fall through to SPA 200)
+[[redirects]]
+  from = "/assets/*"
+  to = "/404.html"
+  status = 404
+
 # Handle client-side routing
 [[redirects]]
   from = "/*"
@@ -24,6 +30,7 @@
   from = "/sim-studio/*"
   to = "/sim-studio/index.html"
   status = 200
+
 
 # Ensure sim-studio assets are served with correct MIME types
 [[headers]]
