@@ -10,5 +10,8 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
+User-agent: AhrefsBot
+Disallow: /
+
 User-agent: *
 Allow: /
